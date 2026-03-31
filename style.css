@@ -1,1 +1,75 @@
-style.css
+/* 1. Design global */
+body {
+    background-color: #f7f7f7; /* Un gris très clair pour faire ressortir le blanc */
+    color: #575757;
+    font-family: 'Lora', serif; /* Attention: c'est font-family, pas front */
+    font-size: 17px;
+    font-weight: lighter;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Roboto', sans-serif;
+    color: #5b2817;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 900;
+}
+
+/* 2. Le Container (La clé pour le responsive) */
+.container {
+    width: 700px;        /* Largeur sur ordinateur */
+    max-width: 90%;      /* S'adapte sur mobile (prend 90% de l'écran) */
+    margin: 40px auto;   /* Centre le bloc horizontalement */
+}
+
+/* 3. Les Cartes (Les compartiments) */
+.card-white {
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* 4. Éléments spécifiques */
+.img-circle {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.btn-blue {
+    background-color: #30A4D7;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block; /* Pour que le padding fonctionne bien */
+    transition: background-color 0.3s ease;
+}
+
+.btn-blue:hover {
+    background-color: #1a7fa0;
+    color: white;
+}
+
+.list-inline {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list-inline li {
+    display: inline-block;
+    padding: 0 10px;
+}
+
+
+
+
+
+
+
+
